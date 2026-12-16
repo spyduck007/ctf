@@ -145,7 +145,7 @@ hide:
     </div>
   </a>
 
-  <a href="https://github.com/spyduck007/ScavSite" class="writeup-card" target="_blank" rel="noopener noreferrer">
+  <a href="https://github.com/spyduck007/spyduck007/blob/main/ScavSite.md" class="writeup-card" target="_blank" rel="noopener noreferrer">
     <div class="card-content">
       <div class="card-header">
         <h3 class="card-title">ScavSite</h3>
