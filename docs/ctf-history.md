@@ -27,6 +27,10 @@ Here is a record of my participation and rankings in various CTF competitions.
 
 | Competition                                                                                                                | Rank   | # of Teams |
 | :------------------------------------------------------------------------------------------------------------------------- | :----- | :--------- |
+| [BackdoorCTF 2026](https://ctftime.org/event/3472)                                                                         | 23rd   | 974        |
+| [niteCTF 2026](https://ctftime.org/event/3367)                                                                             | 3rd    | 1339       |
+| [bi0sCTF 2026](https://ctftime.org/event/3480)                                                                             | 9th    | 451        |
+| [WolvCTF 2026](https://ctftime.org/event/3049)                                                                             | 24th   | 622        |
 | [Platypwn 2026](https://ctftime.org/event/3082)                                                                            | 1st 👑 | 202        |
 | [DEADFACE CTF 2026](https://ctftime.org/event/3279)                                                                        | 2nd    | 989        |
 | [FAUST CTF 2026](https://ctftime.org/event/3312)                                                                           | 87th   | 223        |
